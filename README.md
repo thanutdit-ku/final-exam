@@ -1,7 +1,7 @@
 First I'm create all of class. 
 1.class Person
 2.class Customer(Person) using super()
-3.class Driver(Person) do the samve with customer.
+3.class Driver(Person) do the same with customer.
 Last is 4. class DeliveryOrder to summary the result.
 ===========
 
